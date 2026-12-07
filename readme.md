@@ -13,8 +13,11 @@
 
   ## Key Finding
 
-  Nightlife density is a meaningful but not dominant predictor. Spatial error analysis revealed significant Low-Low clusters — beats with systematically below-average detection surrounded by similarly underperforming neighbours — pointing
-   to geographic blind spots likely tied to underreporting rather than model failure.
+  Nightlife proximity adds negligible independent predictive value. The dominant predictors — witness absence, unidentifiable vehicle information, late-night timing and crash geometry — reflect the structural opportunity to flee undetected, not proximity to alcohol-serving venues. Local Moran's I on per-beat recall shows that detection failures are feature-driven, not geography-driven.
+
+  The tuned LightGBM reaches a test ROC-AUC of 0.938 (recall 0.935 at an F2-optimised threshold). Part of this reflects how crashes are recorded: fields such as missing driver details are close to direct markers of a fled scene.
+
+  The full analysis is in `multi_ds/chicago_hitnrun_writeup_v3.ipynb`.
 
   ## Data Sources
 
